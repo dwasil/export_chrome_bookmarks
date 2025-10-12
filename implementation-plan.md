@@ -28,7 +28,7 @@ Create a Chrome extension that allows users to export their bookmarks in JSON fo
     - Update Readme.md with usage instructions
     - Ensure code is clean and commented
 
-[ ] 6. **Package for release**
+[x] 6. **Package for release**
     - Final check of manifest and files
     - Zip for Chrome Web Store or manual install
 

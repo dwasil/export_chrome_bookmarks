@@ -16,3 +16,9 @@ It allows you to export bookmarks by just clicking one button.
 ## Features
 - One-click export of all bookmarks
 - Downloads bookmarks in JSON format
+
+## Packaging for Release
+
+1. Final check: Ensure all files are present (`manifest.json`, `background.js`, `icon.png`, `Readme.md`).
+2. Zip the project folder contents (not the folder itself).
+3. Submit the zip file to the Chrome Web Store or share for manual install.
