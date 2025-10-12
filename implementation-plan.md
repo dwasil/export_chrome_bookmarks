@@ -19,11 +19,11 @@ Create a Chrome extension that allows users to export their bookmarks in JSON fo
 
 [x] 3. **Update manifest.json to include background script**
 
-[ ] 4. **Test extension locally**
+[X] 4. **Test extension locally**
     - Load unpacked extension in Chrome
     - Verify button exports bookmarks as JSON
 
-[ ] 5. **Polish and document**
+[x] 5. **Polish and document**
     - Add basic error handling
     - Update Readme.md with usage instructions
     - Ensure code is clean and commented
