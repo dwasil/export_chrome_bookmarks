@@ -9,10 +9,10 @@ chrome.action.onClicked.addListener(async (tab) => {
         });
         // Convert bookmarks to JSON
         const json = JSON.stringify(bookmarks, null, 2);
-        // Create a Blob and download
-        const url = URL.createObjectURL(new Blob([json], { type: 'application/json' }));
+        // Create a data URL for the JSON file
+        const dataUrl = 'data:application/json,' + encodeURIComponent(json);
         chrome.downloads.download({
-            url,
+            url: dataUrl,
             filename: 'bookmarks.json',
             saveAs: true
         });
