@@ -11,7 +11,7 @@ Create a Chrome extension that allows users to export their bookmarks in JSON fo
     - Ensure permissions for bookmarks and downloads
     - Set up browser action (extension button)
 
-[ ] 2. **Create background script**
+[x] 2. **Create background script**
     - Add event listener for extension button click
     - Fetch all bookmarks using Chrome Bookmarks API
     - Convert bookmarks data to JSON format
