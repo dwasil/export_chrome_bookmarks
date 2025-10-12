@@ -1,6 +1,6 @@
 {
   "name": "Export Chrome Bookmarks",
-  "description": "Easily export, backup, and save your Chrome bookmarks with one click. This extension helps you quickly download all bookmarks in JSON format for backup, migration, or sharing. Perfect for users who want to transfer, save, or share Chrome bookmarks.",
+  "description": "Export, backup, and save Chrome bookmarks in one click. Download bookmarks as JSON for easy backup or migration.",
   "version": "1.0",
   "manifest_version": 3,
   "icons": {
