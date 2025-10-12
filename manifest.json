@@ -4,7 +4,7 @@
   "version": "1.0",
   "manifest_version": 3,
   "action": {
-    "default_icon": "Ex.png"
+    "default_icon": "extension_icon.png"
   },
   "permissions": [
     "bookmarks",
