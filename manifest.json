@@ -1,0 +1,10 @@
+{
+  "name": "Export Chrome Bookmarks",
+  "description": "This extension allows to export bookmarks from the chrome browser by clicking one button",
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_popup": "export.html",
+    "default_icon": "icon.png"
+  }
+}
