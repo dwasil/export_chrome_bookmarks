@@ -4,7 +4,10 @@
   "version": "1.0",
   "manifest_version": 3,
   "action": {
-    "default_popup": "export.html",
     "default_icon": "icon.png"
-  }
+  },
+  "permissions": [
+    "bookmarks",
+    "downloads"
+  ]
 }

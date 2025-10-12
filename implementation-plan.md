@@ -7,7 +7,7 @@ Create a Chrome extension that allows users to export their bookmarks in JSON fo
 
 ## To-Do List
 
-[ ] 1. **Set up manifest.json for Chrome extension**
+[x] 1. **Set up manifest.json for Chrome extension**
     - Ensure permissions for bookmarks and downloads
     - Set up browser action (extension button)
 
