@@ -17,7 +17,7 @@ Create a Chrome extension that allows users to export their bookmarks in JSON fo
     - Convert bookmarks data to JSON format
     - Trigger download of JSON file
 
-[ ] 3. **Update manifest.json to include background script**
+[x] 3. **Update manifest.json to include background script**
 
 [ ] 4. **Test extension locally**
     - Load unpacked extension in Chrome
