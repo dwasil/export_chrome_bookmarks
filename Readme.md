@@ -1,23 +1,44 @@
+# Export Chrome Bookmarks
 
-# Export Chrome Bookmarks Extension
+One-click export of all Chrome bookmarks as a clean JSON file.
 
-Easily export your Chrome bookmarks with one click! This extension is designed for users who want to quickly backup, save, or transfer their bookmarks from the Chrome browser. Perfect for anyone looking to migrate bookmarks, create a backup, or share their favorite sites.
+[Install from Chrome Web Store](https://chromewebstore.google.com/detail/export-chrome-bookmarks/mclhaeaalnfnaepilgaemobaphdadahi)
 
-## Key Features
-- One-click export of all Chrome bookmarks
-- Saves bookmarks in a clean, portable JSON format
-- Fast and secure—no data leaves your device
-- Ideal for backup, migration, or sharing
+## How It Works
 
-## How to Use
-1. Click the extension button in the Chrome toolbar.
-3. Your bookmarks will be instantly downloaded as a `bookmarks.json` file.
+Click the extension icon → save dialog opens → done. No menus, no configuration.
 
-## Why Use This Extension?
-- Effortlessly export Chrome bookmarks
-- Transfer bookmarks between devices
-- Share your favorite sites with friends or colleagues
-- No complicated setup—just install and click
+## Features
 
-## SEO Keywords
-Chrome bookmarks export, backup Chrome bookmarks, save bookmarks, export bookmarks extension, bookmarks JSON, Chrome extension, bookmarks migration
+- One-click export as portable JSON
+- Works fully offline — no data leaves your machine
+- Only 2 permissions: `bookmarks` and `downloads`
+- No account, no tracking, no data collection
+- Lightweight — a few KB total
+
+## Use Cases
+
+- **Backup** — save your bookmarks before a Chrome reset or OS reinstall
+- **Migration** — export bookmarks to move to another browser
+- **Sharing** — send your bookmark collection to a friend or colleague
+- **Archiving** — keep periodic snapshots of your saved links
+
+## Install from Source
+
+1. Clone this repository
+2. Open `chrome://extensions` in Chrome
+3. Enable **Developer Mode** (top right)
+4. Click **Load unpacked** and select the cloned folder
+
+## Privacy
+
+This extension requests only the minimum permissions needed:
+
+- **bookmarks** — to read your bookmark tree
+- **downloads** — to save the JSON file
+
+No data is collected, transmitted, or stored externally. Everything runs locally on your device.
+
+## License
+
+MIT

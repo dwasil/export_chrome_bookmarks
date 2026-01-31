@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+  <!-- Promo 1: Clean Hero — App icon centered, tagline below, gradient background -->
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#4A90D9"/>
+    </linearGradient>
+    <linearGradient id="icon1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A90D9"/>
+      <stop offset="100%" stop-color="#2C5F9E"/>
+    </linearGradient>
+    <filter id="shadow1" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="800" fill="url(#bg1)"/>
+
+  <!-- Subtle dot pattern -->
+  <g opacity="0.06">
+    <circle cx="100" cy="100" r="3" fill="#FFF"/><circle cx="200" cy="100" r="3" fill="#FFF"/>
+    <circle cx="300" cy="100" r="3" fill="#FFF"/><circle cx="400" cy="100" r="3" fill="#FFF"/>
+    <circle cx="100" cy="200" r="3" fill="#FFF"/><circle cx="200" cy="200" r="3" fill="#FFF"/>
+    <circle cx="300" cy="200" r="3" fill="#FFF"/><circle cx="400" cy="200" r="3" fill="#FFF"/>
+    <circle cx="880" cy="600" r="3" fill="#FFF"/><circle cx="980" cy="600" r="3" fill="#FFF"/>
+    <circle cx="1080" cy="600" r="3" fill="#FFF"/><circle cx="1180" cy="600" r="3" fill="#FFF"/>
+    <circle cx="880" cy="700" r="3" fill="#FFF"/><circle cx="980" cy="700" r="3" fill="#FFF"/>
+    <circle cx="1080" cy="700" r="3" fill="#FFF"/><circle cx="1180" cy="700" r="3" fill="#FFF"/>
+  </g>
+
+  <!-- Large app icon centered -->
+  <g transform="translate(640, 300)" filter="url(#shadow1)">
+    <rect x="-80" y="-80" width="160" height="160" rx="36" fill="url(#icon1)"/>
+    <path d="M-30,-64 h60 a6 6 0 0 1 6 6v100 l-36,-24 l-36,24 V-58 a6 6 0 0 1 6-6z" fill="#FFFFFF" opacity="0.95"/>
+    <g transform="translate(0,-12)">
+      <rect x="-6" y="-26" width="12" height="38" rx="6" fill="#2C5F9E"/>
+      <polygon points="-18,10 0,32 18,10" fill="#2C5F9E"/>
+    </g>
+  </g>
+
+  <!-- Title -->
+  <text x="640" y="480" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="700" fill="#FFFFFF">Export Chrome Bookmarks</text>
+
+  <!-- Tagline -->
+  <text x="640" y="535" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="28" fill="#FFFFFF" opacity="0.75">One click. All your bookmarks. Saved as JSON.</text>
+
+  <!-- Pill badges -->
+  <g transform="translate(640, 600)">
+    <rect x="-280" y="-20" width="160" height="40" rx="20" fill="#FFFFFF" opacity="0.15"/>
+    <text x="-200" y="6" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#FFFFFF" opacity="0.9">One-Click Export</text>
+
+    <rect x="-80" y="-20" width="160" height="40" rx="20" fill="#FFFFFF" opacity="0.15"/>
+    <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#FFFFFF" opacity="0.9">JSON Download</text>
+
+    <rect x="120" y="-20" width="160" height="40" rx="20" fill="#FFFFFF" opacity="0.15"/>
+    <text x="200" y="6" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#FFFFFF" opacity="0.9">100% Private</text>
+  </g>
+</svg>

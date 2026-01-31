@@ -1,7 +1,7 @@
 {
   "name": "Export Chrome Bookmarks",
   "description": "Export, backup, and save Chrome bookmarks in one click. Download bookmarks as JSON for easy backup or migration.",
-  "version": "1.0",
+  "version": "1.1",
   "manifest_version": 3,
   "icons": {
     "16": "icons/icon16.png",

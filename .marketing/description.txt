@@ -1,0 +1,21 @@
+Short description (manifest/store summary, 132 chars max):
+
+Bookmarks export made easy — export Chrome bookmarks in one click. Download, backup & migrate your bookmarks as JSON instantly.
+
+Detailed description (store listing):
+
+The simplest way to export bookmarks from Chrome.
+
+Wondering how to export bookmarks? Or specifically, how to export bookmarks from Chrome? This extension does it in a single click — no menus, no digging through settings.
+
+Export Chrome Bookmarks lets you instantly download all your Chrome bookmarks as a clean JSON file. Whether you need a quick backup, want to migrate to another browser, or just want a local copy of your bookmarks for safekeeping — this is the fastest way to do it.
+
+Key Features:
+
+One-click bookmarks export — no extra steps
+Downloads your complete Chrome bookmarks tree as JSON
+Perfect for backup, migration, or archiving
+Lightweight — no unnecessary permissions, no data collection
+Works offline, entirely local
+[EFF](https://eff.org)
+Stop searching "how to export bookmarks from Chrome" — install once, click once, done.
